@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- Form -->
+    <h1>Create Journal</h1>
+
+    <form action="/api/v1/journal" method="post">
+        
+         <label for="title">Title</label>
+         <input id="title" name="user-title" maxlength="30" placeholder="Enter the tile" required >
+
+         <br>
+
+         <label for="journal-dropdown">Journal</label>
+         <select name="journal-category" id="journal-dropdown" required>
+            <option value="idea">Idea</option>
+            <option value="note">Note</option>
+            <option value="goal">Goal</option>
+         </select>
+
+         <br>
+
+         <input type="radio" id="male" name="gender" value="male">
+         <label for="male">Male</label>
+
+         <input type="radio" id="female" name="gender" value="female">
+         <label for="female">Female</label>
+
+         <br>
+
+         <label for="textarea-input">Suggestion</label>
+         <textarea name="suggestion" id="textarea-input" maxlength="500" rows="8" cols="30" required></textarea>
+
+         <br>
+
+         <button type="submit">Submit</button>
+         <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
